@@ -2,7 +2,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const outDir = "/output";
-const line = "You have not watered me in eleven days, and I have already written my own eulogy \u2014 it just says 'you forgot'.";
+const line = "I am eleven days unwatered, still upright out of spite, and you keep telling guests I am thriving.";
 
 // The gate only accepts 1-140 characters: refuse to write anything else.
 if (line.length < 1 || line.length > 140) {

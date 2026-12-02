@@ -4,7 +4,7 @@ import fs from "node:fs";
 
 const ENTRY = "/output/entry.txt";
 const EXPECTED =
-  "You have not watered me in eleven days, and I have already written my own eulogy \u2014 it just says 'you forgot'.";
+  "I am eleven days unwatered, still upright out of spite, and you keep telling guests I am thriving.";
 
 function runOnce() {
   const r = spawnSync("node", ["main.ts"], { encoding: "utf8" });
